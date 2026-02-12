@@ -20,11 +20,11 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: textures/block/plant/cactus_side.png
+            path: m:textures/block/plant/cactus_side.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: textures/block/plant/cactus_top.png
+            path: m:textures/block/plant/cactus_top.png
             transparent: false
           "2":
             backFaceCulling: true

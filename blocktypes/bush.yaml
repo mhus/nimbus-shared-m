@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: textures/block/plant/grass.png
+            path: m:textures/block/plant/grass.png
             transparent: false
   title: Bush
   type: PLANT
